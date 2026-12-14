@@ -1,4 +1,4 @@
-package BinarySearch.Fundamentals;
+package BinarySearch.Easy;
 
 public class SearchXSorted {
     public static int binary(int[] nums,int target){

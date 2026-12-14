@@ -1,4 +1,4 @@
-package BinarySearch.Fundamentals;
+package BinarySearch.Easy;
 
 public class UpperBound3 {
     public static int upper(int[] nums,int x){

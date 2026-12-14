@@ -1,14 +1,15 @@
-package BinarySearch.Fundamentals;
+package BinarySearch.Easy;
 
-public class LowerBound2 {
-    public static int lower(int[] nums,int x){
+public class SearchInsertPosition {
+    public static int searchpos(int nums[],int target){
         int n=nums.length;
+        int ans=n;
         int low=0;
         int high=n-1;
-        int ans=n;
         while(low<=high){
             int mid=(low+high)/2;
-            if(nums[mid]>=x){
+            
+            if(nums[mid]>=target){
                 ans=mid;
                 high=mid-1;
             }
@@ -17,10 +18,11 @@ public class LowerBound2 {
             }
         }
         return ans;
+        
     }
     public static void main(String[] args) {
-        int[] nums={1,2,3,3,7,8,9,9,9,11};
-        int x=8;
-        System.out.println("Lower bound is at index:"+lower(nums, x));
+        int nums[]={1,2,6,7};
+        int target=5;
+        System.out.println("Insert Position is:"+searchpos(nums, target));
     }
 }
