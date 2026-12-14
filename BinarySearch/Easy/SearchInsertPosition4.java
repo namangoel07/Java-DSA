@@ -1,6 +1,6 @@
 package BinarySearch.Easy;
 
-public class SearchInsertPosition {
+public class SearchInsertPosition4 {
     public static int searchpos(int nums[],int target){
         int n=nums.length;
         int ans=n;
